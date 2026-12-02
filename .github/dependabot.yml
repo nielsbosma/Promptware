@@ -1,0 +1,13 @@
+# Dependabot version updates: one grouped pull request per ecosystem a week.
+version: 2
+updates:
+  - package-ecosystem: "npm"
+    directories:
+      - "/presentation"
+    schedule:
+      interval: "weekly"
+    open-pull-requests-limit: 5
+    groups:
+      npm:
+        patterns:
+          - "*"
