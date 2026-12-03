@@ -12,7 +12,7 @@
   "author": "",
   "license": "ISC",
   "dependencies": {
-    "@slidev/cli": "^52.14.1",
+    "@slidev/cli": "^53.2.1",
     "@slidev/theme-default": "^0.25.0",
     "slidev-theme-excali-slide": "^1.4.0"
   },
